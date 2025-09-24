@@ -1,0 +1,274 @@
+body{
+    background-color: white;
+    font-size: 18px;
+    
+}
+
+.parent{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+/* section 1 */
+.section1{
+    background-image: url(/images/bg-hero-desktop.svg);
+    background-color:  hsl(193, 100%, 96%);
+   
+}
+.header{
+    display: flex;
+    justify-content: flex-start;
+    gap: 650px;
+    padding-top: 40px;
+    width: 100%;
+}
+.header img{
+    width: 200px;
+    height: 40px;
+}
+.button{
+    width: 200px;
+    height: 40px;
+    border-radius: 18px;
+    border: none;
+    background-color: white;
+    box-shadow: 1px 1px 0 rgb(245, 234, 234);
+}
+.button a{
+    color: black;
+    text-decoration: none;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-right: 30px;
+}
+.left button{
+    width: 200px;
+    height: 40px;
+    background-color: hsl(322, 100%, 66%) ;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 2px 2px 0 rgb(197, 191, 191);
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+.left button a{
+    color: white;
+    text-decoration: none;
+}
+.chats{
+    width: 45%;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    padding-right: 30px;
+    
+}
+.title{
+    line-height: 2rem;
+    margin-bottom:8px ;
+    font-family: "Young Serif", serif;
+    font-style: normal;
+}
+.about{
+    line-height: 1.2;
+    margin-bottom: 5px;
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-size: 23px;
+    font-style: normal;
+    width: 70%;
+
+}
+/* general */
+h2{
+    font-weight: 700;
+}
+h3{
+    font-weight: 600;
+}
+/* section 2 */
+.section2{
+    display: flex;
+    margin-top: 200px;
+    padding: 30px;
+    margin: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 2px 2px rgb(220, 216, 216);
+}
+.section2 img{
+    width: 400px;
+    margin-left: 60px;
+}
+.section2 p{
+    color:  hsl(208, 11%, 55%);
+    margin-top: 8px;
+}
+/* section 3 */
+.section3{
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 200px;
+    padding: 30px;
+    margin: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 2px 2px rgb(220, 216, 216);
+}
+.section3 img{
+    width: 400px;
+    margin-right: 60px;
+}
+.section3 p{
+    color:  hsl(208, 11%, 55%);
+    margin-top: 8px;
+}
+/* section 4 */
+.section4{
+    display: flex;
+    margin-top: 200px;
+    padding: 30px;
+    margin: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 2px 2px rgb(220, 216, 216);
+}
+.section4 img{
+    width: 400px;
+    margin-left: 60px;
+}
+.section4 p{
+    color:  hsl(208, 11%, 55%);
+    margin-top: 8px;
+}
+/* section 5 */
+.section5{
+    position: absolute;
+    margin-top: 200px;
+
+} 
+.final{
+    text-align: center; 
+    width: 500px;
+    height: 150px;
+    background-color:white;
+    margin-left: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 1px 1px rgb(216, 200, 200);
+    position: absolute;
+    top: -100px;
+}
+.final button{
+    width: 250px;
+    height: 40px;
+    background-color: hsl(322, 100%, 66%) ;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 2px 2px 0 rgb(182, 173, 173);
+
+}
+.final button a{
+    color: white;
+    text-decoration: none;
+}
+.huddle{
+    margin-top: 80px;
+}
+.footer{
+    background-color: hsl(192, 100%, 9%);
+    color: white;
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    width: 100%;
+    /* position: relative; */
+}
+.footer1{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+    margin-bottom: 20px;
+}
+.location{
+    display: flex;
+    margin-top: 10px;
+}
+.location img{
+    height: 30px;
+    margin-right: 10px;
+    margin-top: 20px;
+
+}
+.contact{
+    display: flex;
+     margin-right: 5px;
+}
+.contact img{
+    height: 20px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.email{
+    display: flex;
+     margin-right: 5px;
+}
+.email img{
+    height: 20px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.footer2{
+    margin-top: 100px;
+    margin-left: 80px;
+   display: flex;
+   flex-direction: column;
+
+}
+.footer2 a{
+    color: white;
+    text-decoration: none;
+
+}
+.more{
+    margin: 10px;
+}
+
+.footer3{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.footer3 a{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+
+}
+.footer4{
+    display: block;
+    margin-left: 100px; 
+    
+    
+}
+.socials{
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+}
+.socials a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    border: 1.5px solid white;
+    border-radius: 40%;
+}
+.footer4 p{
+    margin-top: 300px;
+
+}
